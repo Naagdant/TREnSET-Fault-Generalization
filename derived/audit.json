@@ -1,0 +1,45 @@
+{
+  "records": 7200,
+  "base_cases": 1200,
+  "class_counts": {
+    "LG": 5040,
+    "LLG": 1080,
+    "LL": 720,
+    "LLL": 360
+  },
+  "types": {
+    "FT": 5040,
+    "FFT": 1080,
+    "FF": 720,
+    "FFF": 360
+  },
+  "grounded_metadata_duplicate": true,
+  "excluded_grounded_three_phase_records": 360,
+  "corrected_header": "FFF.csv missing total-resistance header; parsed positional fields explicitly",
+  "feature_count": 56,
+  "sampling_hz": 4000,
+  "window_samples": 80,
+  "post_onset_offset_s": 0.005,
+  "pre_fault_offset_s": 0.005,
+  "source_metadata_time_header": "ms",
+  "observed_onset_units": "seconds",
+  "fixed_prefault_unique_by_topology": {
+    "S1": 1534,
+    "S2": 1511,
+    "S3": 1509
+  },
+  "clean_counts": {
+    "LG": 2520,
+    "LL": 360,
+    "LLG": 540,
+    "LLL": 180
+  },
+  "all_waveform_hash_duplicates": 8,
+  "clean_hash_duplicates": 6,
+  "prefault_local_current_medians": {
+    "S1": 0.42363706371240756,
+    "S2": 0.13933485587684855,
+    "S3": 0.0011792096071315393
+  },
+  "source_zip_sha256": "cf453b7495f9239facc2a36a91e7f9799ce0af7da692a20bcdaae738457499d0"
+}
