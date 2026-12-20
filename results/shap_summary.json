@@ -1,0 +1,16 @@
+{
+  "n": 156,
+  "background_n": 100,
+  "model": "RF raw random_0",
+  "target": "true class, fixed within pair",
+  "additivity_max_error": 4.4399525389593464e-08,
+  "median_top5_jaccard": 1.0,
+  "median_spearman_abs": 0.9847573479152427,
+  "changed_predictions": 0,
+  "sample_class_counts": {
+    "LG": 40,
+    "LL": 40,
+    "LLG": 40,
+    "LLL": 36
+  }
+}

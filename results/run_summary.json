@@ -1,0 +1,22 @@
+{
+  "splits": 59,
+  "clean_records": 3594,
+  "independent_groups": 1198,
+  "alias_groups": {
+    "FT0007": [
+      "FT0007",
+      "FT0055"
+    ],
+    "FT0349": [
+      "FT0349",
+      "FT0403"
+    ]
+  },
+  "labels": [
+    "LG",
+    "LL",
+    "LLG",
+    "LLL"
+  ],
+  "elapsed_s": 164.72978241600504
+}

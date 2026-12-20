@@ -1,0 +1,482 @@
+{
+  "tables": [
+    {
+      "protocol": "grouped_random",
+      "representation": "normalized",
+      "model": "DT",
+      "median_f1": 0.9813990378149603,
+      "min_f1": 0.9678669471038938,
+      "max_f1": 0.9944585295182904,
+      "median_ba": 0.982473544973545,
+      "median_accuracy": 0.9847222222222224,
+      "n_splits": 20
+    },
+    {
+      "protocol": "grouped_random",
+      "representation": "normalized",
+      "model": "RF",
+      "median_f1": 0.9935506611056244,
+      "min_f1": 0.9854082819921032,
+      "max_f1": 1.0,
+      "median_ba": 0.9918981481481481,
+      "median_accuracy": 0.9951388888888888,
+      "n_splits": 20
+    },
+    {
+      "protocol": "grouped_random",
+      "representation": "normalized",
+      "model": "SVM",
+      "median_f1": 0.9884629416026733,
+      "min_f1": 0.9737103233160324,
+      "max_f1": 0.9985996641024352,
+      "median_ba": 0.9858630952380953,
+      "median_accuracy": 0.9916666666666668,
+      "n_splits": 20
+    },
+    {
+      "protocol": "grouped_random",
+      "representation": "raw",
+      "model": "DT",
+      "median_f1": 0.9845308970068237,
+      "min_f1": 0.970836375550316,
+      "max_f1": 0.9943370037938372,
+      "median_ba": 0.9832175925925926,
+      "median_accuracy": 0.9854166666666668,
+      "n_splits": 20
+    },
+    {
+      "protocol": "grouped_random",
+      "representation": "raw",
+      "model": "RF",
+      "median_f1": 0.9942668852215284,
+      "min_f1": 0.983886641614208,
+      "max_f1": 1.0,
+      "median_ba": 0.9918981481481481,
+      "median_accuracy": 0.9951388888888888,
+      "n_splits": 20
+    },
+    {
+      "protocol": "grouped_random",
+      "representation": "raw",
+      "model": "SVM",
+      "median_f1": 0.9920921492760644,
+      "min_f1": 0.9782900356245244,
+      "max_f1": 1.0,
+      "median_ba": 0.9907407407407408,
+      "median_accuracy": 0.9944444444444444,
+      "n_splits": 20
+    },
+    {
+      "protocol": "location_holdout",
+      "representation": "normalized",
+      "model": "DT",
+      "median_f1": 0.9815259109376757,
+      "min_f1": 0.9457895982286226,
+      "max_f1": 0.9942948765754344,
+      "median_ba": 0.9803240740740742,
+      "median_accuracy": 0.9831932773109244,
+      "n_splits": 30
+    },
+    {
+      "protocol": "location_holdout",
+      "representation": "normalized",
+      "model": "RF",
+      "median_f1": 0.9942948765754344,
+      "min_f1": 0.9828571428571428,
+      "max_f1": 1.0,
+      "median_ba": 0.9907407407407408,
+      "median_accuracy": 0.9944444444444444,
+      "n_splits": 30
+    },
+    {
+      "protocol": "location_holdout",
+      "representation": "normalized",
+      "model": "SVM",
+      "median_f1": 0.9942948765754344,
+      "min_f1": 0.9637731651851996,
+      "max_f1": 1.0,
+      "median_ba": 0.9907407407407408,
+      "median_accuracy": 0.9944444444444444,
+      "n_splits": 30
+    },
+    {
+      "protocol": "location_holdout",
+      "representation": "raw",
+      "model": "DT",
+      "median_f1": 0.9801795132784308,
+      "min_f1": 0.936961363383886,
+      "max_f1": 0.9942948765754344,
+      "median_ba": 0.9811507936507936,
+      "median_accuracy": 0.9805555555555556,
+      "n_splits": 30
+    },
+    {
+      "protocol": "location_holdout",
+      "representation": "raw",
+      "model": "RF",
+      "median_f1": 0.9957316892361765,
+      "min_f1": 0.9823529411764708,
+      "max_f1": 1.0,
+      "median_ba": 0.9930555555555556,
+      "median_accuracy": 0.9958333333333333,
+      "n_splits": 30
+    },
+    {
+      "protocol": "location_holdout",
+      "representation": "raw",
+      "model": "SVM",
+      "median_f1": 0.9957521403505694,
+      "min_f1": 0.969449374940357,
+      "max_f1": 1.0,
+      "median_ba": 0.9948743386243386,
+      "median_accuracy": 0.9958333333333333,
+      "n_splits": 30
+    },
+    {
+      "protocol": "scenario_holdout",
+      "representation": "normalized",
+      "model": "DT",
+      "median_f1": 0.8969970768004252,
+      "min_f1": 0.7564935064935066,
+      "max_f1": 0.9541198118994072,
+      "median_ba": 0.8888888888888888,
+      "median_accuracy": 0.9208333333333332,
+      "n_splits": 9
+    },
+    {
+      "protocol": "scenario_holdout",
+      "representation": "normalized",
+      "model": "RF",
+      "median_f1": 0.9442724458204336,
+      "min_f1": 0.8298838004101162,
+      "max_f1": 0.9728867623604466,
+      "median_ba": 0.9528769841269842,
+      "median_accuracy": 0.9375,
+      "n_splits": 9
+    },
+    {
+      "protocol": "scenario_holdout",
+      "representation": "normalized",
+      "model": "SVM",
+      "median_f1": 0.8875857279873205,
+      "min_f1": 0.0652173913043478,
+      "max_f1": 0.9419941315329284,
+      "median_ba": 0.9017857142857144,
+      "median_accuracy": 0.925,
+      "n_splits": 9
+    },
+    {
+      "protocol": "scenario_holdout",
+      "representation": "raw",
+      "model": "DT",
+      "median_f1": 0.8654229695314657,
+      "min_f1": 0.8216386554621848,
+      "max_f1": 0.9776775944325294,
+      "median_ba": 0.9196428571428572,
+      "median_accuracy": 0.875,
+      "n_splits": 9
+    },
+    {
+      "protocol": "scenario_holdout",
+      "representation": "raw",
+      "model": "RF",
+      "median_f1": 0.9577639751552796,
+      "min_f1": 0.8852930151193302,
+      "max_f1": 0.9913778529163144,
+      "median_ba": 0.9677579365079364,
+      "median_accuracy": 0.9625,
+      "n_splits": 9
+    },
+    {
+      "protocol": "scenario_holdout",
+      "representation": "raw",
+      "model": "SVM",
+      "median_f1": 0.9182692307692308,
+      "min_f1": 0.7968678797214467,
+      "max_f1": 0.9870132622782052,
+      "median_ba": 0.9375,
+      "median_accuracy": 0.9416666666666668,
+      "n_splits": 9
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "S1",
+      "representation": "normalized",
+      "model": "DT",
+      "median_f1": 0.9258720930232558,
+      "min_f1": 0.8381940207443563,
+      "max_f1": 0.9541198118994072,
+      "median_ba": 0.9107142857142856
+    },
+    {
+      "scenario": "S1",
+      "representation": "normalized",
+      "model": "RF",
+      "median_f1": 0.9728867623604466,
+      "min_f1": 0.9679748822605966,
+      "max_f1": 0.9728867623604466,
+      "median_ba": 0.9583333333333334
+    },
+    {
+      "scenario": "S1",
+      "representation": "normalized",
+      "model": "SVM",
+      "median_f1": 0.9371724766461608,
+      "min_f1": 0.8793510010711888,
+      "max_f1": 0.9403010033444816,
+      "median_ba": 0.9166666666666666
+    },
+    {
+      "scenario": "S1",
+      "representation": "raw",
+      "model": "DT",
+      "median_f1": 0.9241038210706,
+      "min_f1": 0.8645702306079665,
+      "max_f1": 0.9776775944325294,
+      "median_ba": 0.9146825396825398
+    },
+    {
+      "scenario": "S1",
+      "representation": "raw",
+      "model": "RF",
+      "median_f1": 0.9869180454020776,
+      "min_f1": 0.9728867623604466,
+      "max_f1": 0.9913778529163144,
+      "median_ba": 0.9791666666666666
+    },
+    {
+      "scenario": "S1",
+      "representation": "raw",
+      "model": "SVM",
+      "median_f1": 0.9646800815666962,
+      "min_f1": 0.9182692307692308,
+      "max_f1": 0.9870132622782052,
+      "median_ba": 0.9811507936507936
+    },
+    {
+      "scenario": "S2",
+      "representation": "normalized",
+      "model": "DT",
+      "median_f1": 0.8681340537673617,
+      "min_f1": 0.7564935064935066,
+      "max_f1": 0.9296551724137933,
+      "median_ba": 0.9027777777777778
+    },
+    {
+      "scenario": "S2",
+      "representation": "normalized",
+      "model": "RF",
+      "median_f1": 0.9442724458204336,
+      "min_f1": 0.9250440917107584,
+      "max_f1": 0.9587311862760964,
+      "median_ba": 0.9632936507936508
+    },
+    {
+      "scenario": "S2",
+      "representation": "normalized",
+      "model": "SVM",
+      "median_f1": 0.8932137667032928,
+      "min_f1": 0.8875857279873205,
+      "max_f1": 0.9419941315329284,
+      "median_ba": 0.9320436507936508
+    },
+    {
+      "scenario": "S2",
+      "representation": "raw",
+      "model": "DT",
+      "median_f1": 0.8315905338470005,
+      "min_f1": 0.8216386554621848,
+      "max_f1": 0.9219814241486068,
+      "median_ba": 0.8521825396825398
+    },
+    {
+      "scenario": "S2",
+      "representation": "raw",
+      "model": "RF",
+      "median_f1": 0.9577639751552796,
+      "min_f1": 0.9558823529411764,
+      "max_f1": 0.9823529411764708,
+      "median_ba": 0.9469246031746033
+    },
+    {
+      "scenario": "S2",
+      "representation": "raw",
+      "model": "SVM",
+      "median_f1": 0.928247611101178,
+      "min_f1": 0.7968678797214467,
+      "max_f1": 0.9567871177663464,
+      "median_ba": 0.8993055555555556
+    },
+    {
+      "scenario": "S3",
+      "representation": "normalized",
+      "model": "DT",
+      "median_f1": 0.8969970768004252,
+      "min_f1": 0.8121651785714286,
+      "max_f1": 0.9172077922077922,
+      "median_ba": 0.8745039682539683
+    },
+    {
+      "scenario": "S3",
+      "representation": "normalized",
+      "model": "RF",
+      "median_f1": 0.8651863600317209,
+      "min_f1": 0.8298838004101162,
+      "max_f1": 0.9059907834101384,
+      "median_ba": 0.9330357142857144
+    },
+    {
+      "scenario": "S3",
+      "representation": "normalized",
+      "model": "SVM",
+      "median_f1": 0.0652173913043478,
+      "min_f1": 0.0652173913043478,
+      "max_f1": 0.0652173913043478,
+      "median_ba": 0.25
+    },
+    {
+      "scenario": "S3",
+      "representation": "raw",
+      "model": "DT",
+      "median_f1": 0.8654229695314657,
+      "min_f1": 0.8449848024316109,
+      "max_f1": 0.9006493506493507,
+      "median_ba": 0.9196428571428572
+    },
+    {
+      "scenario": "S3",
+      "representation": "raw",
+      "model": "RF",
+      "median_f1": 0.9348011363636364,
+      "min_f1": 0.8852930151193302,
+      "max_f1": 0.955026455026455,
+      "median_ba": 0.9677579365079364
+    },
+    {
+      "scenario": "S3",
+      "representation": "raw",
+      "model": "SVM",
+      "median_f1": 0.9017611447440836,
+      "min_f1": 0.8801062091503268,
+      "max_f1": 0.91426807847816,
+      "median_ba": 0.9365079365079364
+    }
+  ],
+  "bootstrap": [
+    {
+      "protocol": "grouped_random",
+      "fold": "random_0",
+      "clusters": 240,
+      "replicates": 1000,
+      "rf_raw_f1_interval": [
+        0.9776775944325294,
+        1.0
+      ],
+      "normalized_minus_raw_interval": [
+        -0.00924609416571018,
+        0.0
+      ]
+    },
+    {
+      "protocol": "scenario_holdout",
+      "fold": "S3_0",
+      "clusters": 240,
+      "replicates": 1000,
+      "rf_raw_f1_interval": [
+        0.856187190640468,
+        0.9129866302363141
+      ],
+      "normalized_minus_raw_interval": [
+        -0.07769338616039445,
+        -0.03318966814120619
+      ]
+    }
+  ],
+  "svm_S3_seed0_confusion": {
+    "raw": [
+      [
+        137,
+        0,
+        31,
+        0
+      ],
+      [
+        0,
+        23,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        34,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12
+      ]
+    ],
+    "normalized": [
+      [
+        0,
+        0,
+        168,
+        0
+      ],
+      [
+        0,
+        0,
+        24,
+        0
+      ],
+      [
+        0,
+        0,
+        36,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0
+      ]
+    ]
+  },
+  "seed_diagnostics": [
+    {
+      "model": "DT",
+      "n": 20,
+      "normalized_wins": 9,
+      "ties": 2,
+      "median_normalized_minus_raw": 0.0,
+      "wilcoxon_p": 0.7771175732880233,
+      "interpretation": "descriptive seed sensitivity only; overlapping cases preclude population inference",
+      "holm_p": 1
+    },
+    {
+      "model": "RF",
+      "n": 20,
+      "normalized_wins": 7,
+      "ties": 6,
+      "median_normalized_minus_raw": 0.0,
+      "wilcoxon_p": 0.7535516091563127,
+      "interpretation": "descriptive seed sensitivity only; overlapping cases preclude population inference",
+      "holm_p": 1
+    },
+    {
+      "model": "SVM",
+      "n": 20,
+      "normalized_wins": 3,
+      "ties": 1,
+      "median_normalized_minus_raw": -0.0028463724400132895,
+      "wilcoxon_p": 0.00147716619523738,
+      "interpretation": "descriptive seed sensitivity only; overlapping cases preclude population inference",
+      "holm_p": 0.00443149858571214
+    }
+  ]
+}

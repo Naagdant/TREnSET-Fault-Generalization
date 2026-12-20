@@ -1,0 +1,33 @@
+{
+  "split_checks": 59,
+  "metric_groups_recomputed": 708,
+  "retained_forest_refits": [
+    {
+      "file": "S3_0_normalized.joblib",
+      "prediction_probabilities_exact": true,
+      "max_error": 0.0
+    },
+    {
+      "file": "S3_0_raw.joblib",
+      "prediction_probabilities_exact": true,
+      "max_error": 0.0
+    },
+    {
+      "file": "random_0_normalized.joblib",
+      "prediction_probabilities_exact": true,
+      "max_error": 0.0
+    },
+    {
+      "file": "random_0_raw.joblib",
+      "prediction_probabilities_exact": true,
+      "max_error": 0.0
+    }
+  ],
+  "primary_class_counts": {
+    "LG": 2514,
+    "LLG": 540,
+    "LL": 360,
+    "LLL": 180
+  },
+  "outcome": "PASS for the named deterministic checks; not a certificate of data authenticity or field generalization"
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "representation": "raw",
+    "C": 10,
+    "gamma": 0.017857142857142853,
+    "n_support": 438,
+    "median_max_support_kernel": 0.8037414409554089,
+    "min_max_support_kernel": 0.4264233411484076,
+    "max_max_support_kernel": 0.940710998485995,
+    "below_1e_minus12": 0,
+    "n": 240
+  },
+  {
+    "representation": "normalized",
+    "C": 10,
+    "gamma": 0.01785714285714286,
+    "n_support": 453,
+    "median_max_support_kernel": 0.0,
+    "min_max_support_kernel": 0.0,
+    "max_max_support_kernel": 0.0,
+    "below_1e_minus12": 240,
+    "n": 240
+  }
+]

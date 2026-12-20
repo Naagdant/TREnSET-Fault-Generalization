@@ -1,0 +1,4 @@
+model,n,normalized_wins,ties,median_normalized_minus_raw,wilcoxon_p,interpretation,holm_p
+DT,20,9,2,0.0,0.7771175732880233,descriptive seed sensitivity only; overlapping cases preclude population inference,1.0
+RF,20,7,6,0.0,0.7535516091563127,descriptive seed sensitivity only; overlapping cases preclude population inference,1.0
+SVM,20,3,1,-0.0028463724400132895,0.00147716619523738,descriptive seed sensitivity only; overlapping cases preclude population inference,0.00443149858571214

@@ -1,0 +1,16 @@
+{
+  "n": 112,
+  "background_n": 100,
+  "model": "RF raw S3_0",
+  "target": "true class, fixed within pair",
+  "additivity_max_error": 3.699892925368431e-08,
+  "median_top5_jaccard": 1.0,
+  "median_spearman_abs": 0.9611749726095109,
+  "changed_predictions": 0,
+  "sample_class_counts": {
+    "LG": 40,
+    "LLG": 36,
+    "LL": 24,
+    "LLL": 12
+  }
+}
